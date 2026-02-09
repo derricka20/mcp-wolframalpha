@@ -58,7 +58,7 @@ jsonschema-path==0.3.4
 jsonschema-specifications==2025.4.1
 langchain-core==0.3.72
 langchain-google-genai==2.0.10
-langsmith==0.4.10
+langsmith==0.6.3
 lazy-object-proxy==1.11.0
 markdown-it-py==3.0.0
 markupsafe==3.0.2
