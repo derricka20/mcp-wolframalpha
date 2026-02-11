@@ -76,7 +76,7 @@ packaging==25.0
 pandas==2.3.1
 parse==1.20.2
 pathable==0.4.4
-pillow==11.3.0
+pillow==12.1.1
 propcache==0.3.2
 proto-plus==1.26.1
 protobuf==5.29.5
